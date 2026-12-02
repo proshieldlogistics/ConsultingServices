@@ -2,7 +2,7 @@
 // Creates one tab per form type (order, quote, signup, status_check) automatically
 // and emails you when a new order, quote request, or sign-up arrives.
 
-var NOTIFY_EMAIL = "you@example.com";          // <-- your email address(es), comma-separated
+var NOTIFY_EMAIL = "proshieldlogistics@gmail.com";          // <-- your email address(es), comma-separated
 var NOTIFY_TYPES = ["order", "quote", "signup"]; // which form types trigger an email
 var SEND_CUSTOMER_CONFIRMATION = true;          // email the customer a receipt for orders
 
